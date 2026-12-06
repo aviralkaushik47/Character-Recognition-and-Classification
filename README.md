@@ -120,4 +120,4 @@ The random forest section references a tab-separated `A2/all_features.csv` file 
 - Add reproducible dependency versions and automated tests.
 - Validate models on an independent, authorised test dataset.
 
-**Project context:** Academic machine learning project; datasets and results are for educational experimentation. Only publish source code, images and datasets for which sharing permission has been obtained.
+
